@@ -1,0 +1,9 @@
+schemaPath: ./tables
+package: github.com/zhixingdx/demo/backend/edu/course
+service:
+  serviceType: edu
+  serviceName: course
+  protoPath: ../../api/edu/course/v1
+  protoImportPath: edu/course/v1
+  protoGoModule: github.com/zhixingdx/demo/backend/api
+  apiPrefix: /api/edu/course

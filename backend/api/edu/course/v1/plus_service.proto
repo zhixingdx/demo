@@ -1,0 +1,9 @@
+
+
+	syntax = "proto3";
+	package api.edu.course;
+	option go_package ="github.com/zhixingdx/demo/backend/api/edu/course/v1;course";
+	option java_multiple_files = true;
+	option java_package = "api.edu.course";
+
+service EduCourseManagePlus {}
