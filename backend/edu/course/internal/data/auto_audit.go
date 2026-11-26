@@ -9,9 +9,9 @@ import (
 	"github.com/google/uuid"
 	"github.com/zhixingdx/demo/backend/edu/course/internal/data/ent"
 	"github.com/zhixingdx/demo/backend/edu/course/internal/data/ent/course" // NewGeneratedAuditRuntime 按既有服务地址和部署身份创建当前服务唯一审计运行时。
-	"github.com/zhixingdx/oipivot-api/config"
-	"github.com/zhixingdx/oipivot/backend/pkg/audit"
-	log "github.com/zhixingdx/oipivot/backend/pkg/logger/kratoslog"
+	"github.com/zhixingdx/public/api/config"
+	"github.com/zhixingdx/public/pkg/audit"
+	log "github.com/zhixingdx/public/pkg/logger/kratoslog"
 )
 
 func NewGeneratedAuditRuntime(c *config.Config, logger log.Logger) (*audit.Runtime, error) {

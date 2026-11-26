@@ -5,8 +5,8 @@ import (
 	"entgo.io/ent"
 	"entgo.io/ent/schema"
 	"entgo.io/ent/schema/field"
-	"github.com/zhixingdx/oipivot/backend/ent/ann"
-	"github.com/zhixingdx/oipivot/backend/ent/mixin"
+	"github.com/zhixingdx/public/ent/ann"
+	"github.com/zhixingdx/public/ent/mixin"
 )
 
 // Course 的备课备注供本校维护，审计更新事件只采集课程标题变更。

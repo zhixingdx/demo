@@ -5,7 +5,7 @@ package service
 import (
 	"context"
 
-	"github.com/zhixingdx/oipivot-api/apicommon/v1"
+	"github.com/zhixingdx/public/api/apicommon/v1"
 	"google.golang.org/protobuf/types/known/emptypb"
 )
 

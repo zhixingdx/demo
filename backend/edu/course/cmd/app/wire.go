@@ -13,15 +13,15 @@ import (
 	"github.com/zhixingdx/demo/backend/edu/course/internal/server"
 	"github.com/zhixingdx/demo/backend/edu/course/internal/service"
 	"github.com/zhixingdx/demo/backend/edu/course/internal/workflow"
-	"github.com/zhixingdx/oipivot-api/config"
-	"github.com/zhixingdx/oipivot/backend/pkg/app"
-	"github.com/zhixingdx/oipivot/backend/pkg/cache"
-	pkgdata "github.com/zhixingdx/oipivot/backend/pkg/data"
-	pkglang "github.com/zhixingdx/oipivot/backend/pkg/lang"
+	"github.com/zhixingdx/public/api/config"
+	"github.com/zhixingdx/public/pkg/app"
+	"github.com/zhixingdx/public/pkg/cache"
+	pkgdata "github.com/zhixingdx/public/pkg/data"
+	pkglang "github.com/zhixingdx/public/pkg/lang"
 
 	"github.com/go-kratos/kratos/v3"
 	"github.com/google/wire"
-	log "github.com/zhixingdx/oipivot/backend/pkg/logger/kratoslog"
+	log "github.com/zhixingdx/public/pkg/logger/kratoslog"
 )
 
 // provideCommonLang 将服务 Lang 中的公共语言包提供给 pkg/cache 工厂。

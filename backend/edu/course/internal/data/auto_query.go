@@ -7,8 +7,8 @@ import (
 
 	"github.com/zhixingdx/demo/backend/edu/course/internal/biz"
 	"github.com/zhixingdx/demo/backend/edu/course/internal/data/ent"
-	"github.com/zhixingdx/oipivot-api/apicommon/v1"
-	"github.com/zhixingdx/oipivot-api/fault"
+	"github.com/zhixingdx/public/api/apicommon/v1"
+	"github.com/zhixingdx/public/api/fault"
 )
 
 // DetailCourse 课程 详情

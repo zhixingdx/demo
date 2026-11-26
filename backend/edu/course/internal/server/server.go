@@ -9,11 +9,11 @@ import (
 	pb "github.com/zhixingdx/demo/backend/api/edu/course/v1"
 	"github.com/zhixingdx/demo/backend/edu/course/internal/lang"
 	"github.com/zhixingdx/demo/backend/edu/course/internal/service"
-	"github.com/zhixingdx/oipivot-api/config"
-	log "github.com/zhixingdx/oipivot/backend/pkg/logger/kratoslog"
-	"github.com/zhixingdx/oipivot/backend/pkg/middleware/auth"
-	"github.com/zhixingdx/oipivot/backend/pkg/middleware/validate"
-	"github.com/zhixingdx/oipivot/backend/pkg/server"
+	"github.com/zhixingdx/public/api/config"
+	log "github.com/zhixingdx/public/pkg/logger/kratoslog"
+	"github.com/zhixingdx/public/pkg/middleware/auth"
+	"github.com/zhixingdx/public/pkg/middleware/validate"
+	"github.com/zhixingdx/public/pkg/server"
 )
 
 // ProviderSet is server providers.

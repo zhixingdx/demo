@@ -7,7 +7,7 @@ import (
 	pb "github.com/zhixingdx/demo/backend/api/edu/course/v1"
 	"github.com/zhixingdx/demo/backend/edu/course/internal/biz"
 	"github.com/zhixingdx/demo/backend/edu/course/internal/lang"
-	log "github.com/zhixingdx/oipivot/backend/pkg/logger/kratoslog"
+	log "github.com/zhixingdx/public/pkg/logger/kratoslog"
 )
 
 // ProviderSet is service providers.

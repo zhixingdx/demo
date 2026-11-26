@@ -5,7 +5,7 @@ package data
 import (
 	"context"
 
-	"github.com/zhixingdx/oipivot-api/fault"
+	"github.com/zhixingdx/public/api/fault"
 )
 
 // DelCourse 删除课程

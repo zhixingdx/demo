@@ -8,9 +8,9 @@ import (
 
 	pb "github.com/zhixingdx/demo/backend/api/edu/course/v1"
 	"github.com/zhixingdx/demo/backend/edu/course/internal/lang"
-	"github.com/zhixingdx/oipivot-api/apicommon/v1"
-	"github.com/zhixingdx/oipivot-api/fault"
-	"github.com/zhixingdx/oipivot/backend/pkg/middleware/meta"
+	"github.com/zhixingdx/public/api/apicommon/v1"
+	"github.com/zhixingdx/public/api/fault"
+	"github.com/zhixingdx/public/pkg/middleware/meta"
 	"google.golang.org/protobuf/types/known/emptypb"
 )
 

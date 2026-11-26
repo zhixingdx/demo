@@ -2,7 +2,7 @@
 
 本项目用公共 SDK 开发 `edu-course`。服务把课程按租户写入 MySQL，通过 SDK 的审计生产者向平台镜像 `base-audit` 发送 gRPC 事件。Collector 在本地以双向 TLS 接收事件并输出到 Docker 日志。更新事件采集课程标题，排除可能含个人信息的教师备课备注。
 
-仓内保存业务表、生成的业务 PB/Ent/Wire 和业务源码。go.mod 同时锁定公共仓根模块和 `api/` 子模块，保留平台 Go 类型的导入名。本地演练固定公共预览提交；正式版本发布后，将两条 replace 的目标版本一起升级到相同的 vX.Y.Z。
+仓内保存业务表、生成的业务 PB/Ent/Wire 和业务源码。go.mod 直接锁定一个公共模块 `github.com/zhixingdx/public` 的预览提交，API、pkg 和 Ent 一起升级。正式版本发布后可通过 `go get github.com/zhixingdx/public@vX.Y.Z` 选择对应标签。
 
 ## 启动与验收
 

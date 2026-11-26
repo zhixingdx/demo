@@ -9,9 +9,9 @@ import (
 	kratoserrors "github.com/go-kratos/kratos/v3/errors"
 	"github.com/zhixingdx/demo/backend/edu/course/internal/data/ent"
 	"github.com/zhixingdx/demo/backend/edu/course/internal/lang"
-	"github.com/zhixingdx/oipivot-api/fault"
-	"github.com/zhixingdx/oipivot/backend/pkg/enterr"
-	log "github.com/zhixingdx/oipivot/backend/pkg/logger/kratoslog"
+	"github.com/zhixingdx/public/api/fault"
+	"github.com/zhixingdx/public/pkg/enterr"
+	log "github.com/zhixingdx/public/pkg/logger/kratoslog"
 )
 
 // EntHandler 实现 Handler 接口

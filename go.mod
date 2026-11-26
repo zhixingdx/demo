@@ -13,7 +13,6 @@ require (
 	github.com/nicksnyder/go-i18n/v2 v2.6.1
 	github.com/redis/go-redis/v9 v9.21.0
 	github.com/samber/lo v1.53.0
-	github.com/zhixingdx/oipivot-api v0.1.0
 	go.temporal.io/sdk v1.51.0
 	go.temporal.io/sdk/contrib/opentelemetry v0.9.0
 	go.uber.org/automaxprocs v1.6.0
@@ -81,7 +80,7 @@ require (
 	github.com/tencentcloud/tencentcloud-cls-sdk-go v1.0.14 // indirect
 	github.com/zclconf/go-cty v1.17.0 // indirect
 	github.com/zclconf/go-cty-yaml v1.2.0 // indirect
-	github.com/zhixingdx/oipivot/backend v0.1.0
+	github.com/zhixingdx/public v0.0.0-20261126071117-8a1d59e23011
 	go.opentelemetry.io/auto/sdk v1.2.1 // indirect
 	go.opentelemetry.io/otel v1.47.0 // indirect
 	go.opentelemetry.io/otel/exporters/otlp/otlplog/otlploggrpc v0.23.0 // indirect
@@ -110,8 +109,4 @@ require (
 	sigs.k8s.io/json v0.0.0-20260909141634-11ed52e25bc5 // indirect
 )
 
-replace github.com/zhixingdx/oipivot-api => github.com/zhixingdx/public/api v0.0.0-20261126064841-23b827aadfb1
-
 tool github.com/google/wire/cmd/wire
-
-replace github.com/zhixingdx/oipivot/backend => github.com/zhixingdx/public v0.0.0-20261126064841-23b827aadfb1

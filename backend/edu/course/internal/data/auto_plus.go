@@ -11,7 +11,7 @@ import (
 
 	"github.com/bsm/redislock"
 	"github.com/samber/lo"
-	"github.com/zhixingdx/oipivot/backend/pkg/middleware/meta"
+	"github.com/zhixingdx/public/pkg/middleware/meta"
 )
 
 const (

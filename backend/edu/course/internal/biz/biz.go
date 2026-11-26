@@ -5,8 +5,8 @@ import (
 	"github.com/google/wire"
 	"github.com/zhixingdx/demo/backend/edu/course/internal/conf"
 	"github.com/zhixingdx/demo/backend/edu/course/internal/lang"
-	"github.com/zhixingdx/oipivot-api/config"
-	log "github.com/zhixingdx/oipivot/backend/pkg/logger/kratoslog"
+	"github.com/zhixingdx/public/api/config"
+	log "github.com/zhixingdx/public/pkg/logger/kratoslog"
 )
 
 // ProviderSet is biz providers.

@@ -5,7 +5,7 @@ import (
 	"context"
 
 	"github.com/redis/go-redis/v9"
-	log "github.com/zhixingdx/oipivot/backend/pkg/logger/kratoslog"
+	log "github.com/zhixingdx/public/pkg/logger/kratoslog"
 	"golang.org/x/sync/singleflight"
 
 	"github.com/google/wire"
@@ -13,13 +13,13 @@ import (
 	"github.com/zhixingdx/demo/backend/edu/course/internal/data/ent"
 	"github.com/zhixingdx/demo/backend/edu/course/internal/data/ent/migrate"
 	"github.com/zhixingdx/demo/backend/edu/course/internal/lang"
-	"github.com/zhixingdx/oipivot-api/config"
-	"github.com/zhixingdx/oipivot/backend/ent/driver/my"
-	"github.com/zhixingdx/oipivot/backend/ent/driver/pg"
-	"github.com/zhixingdx/oipivot/backend/ent/table"
-	"github.com/zhixingdx/oipivot/backend/pkg/cache"
+	"github.com/zhixingdx/public/api/config"
+	"github.com/zhixingdx/public/ent/driver/my"
+	"github.com/zhixingdx/public/ent/driver/pg"
+	"github.com/zhixingdx/public/ent/table"
+	"github.com/zhixingdx/public/pkg/cache"
 
-	"github.com/zhixingdx/oipivot/backend/pkg/audit"
+	"github.com/zhixingdx/public/pkg/audit"
 )
 
 // ProviderSet is data providers.

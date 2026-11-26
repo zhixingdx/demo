@@ -11,9 +11,9 @@ import (
 	"github.com/zhixingdx/demo/backend/edu/course/internal/data/ent"
 	"github.com/zhixingdx/demo/backend/edu/course/internal/data/ent/course"
 	"github.com/zhixingdx/demo/backend/edu/course/internal/data/ent/predicate"
-	"github.com/zhixingdx/oipivot-api/apicommon/v1"
-	"github.com/zhixingdx/oipivot-api/fault"
-	"github.com/zhixingdx/oipivot/backend/pkg/utils"
+	"github.com/zhixingdx/public/api/apicommon/v1"
+	"github.com/zhixingdx/public/api/fault"
+	"github.com/zhixingdx/public/pkg/utils"
 )
 
 // 获取 Course 课程操作参数

@@ -14,12 +14,12 @@ import (
 	"github.com/zhixingdx/demo/backend/edu/course/internal/server"
 	"github.com/zhixingdx/demo/backend/edu/course/internal/service"
 	"github.com/zhixingdx/demo/backend/edu/course/internal/workflow"
-	"github.com/zhixingdx/oipivot-api/config"
-	"github.com/zhixingdx/oipivot/backend/pkg/app"
-	"github.com/zhixingdx/oipivot/backend/pkg/cache"
-	data2 "github.com/zhixingdx/oipivot/backend/pkg/data"
-	lang2 "github.com/zhixingdx/oipivot/backend/pkg/lang"
-	"github.com/zhixingdx/oipivot/backend/pkg/logger/kratoslog"
+	"github.com/zhixingdx/public/api/config"
+	"github.com/zhixingdx/public/pkg/app"
+	"github.com/zhixingdx/public/pkg/cache"
+	data2 "github.com/zhixingdx/public/pkg/data"
+	lang2 "github.com/zhixingdx/public/pkg/lang"
+	"github.com/zhixingdx/public/pkg/logger/kratoslog"
 )
 
 import (

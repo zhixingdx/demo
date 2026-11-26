@@ -5,7 +5,7 @@ package workflow
 import (
 	"time"
 
-	"github.com/zhixingdx/oipivot-api/apicommon/v1"
+	"github.com/zhixingdx/public/api/apicommon/v1"
 	"go.temporal.io/sdk/worker"
 	"go.temporal.io/sdk/workflow"
 )

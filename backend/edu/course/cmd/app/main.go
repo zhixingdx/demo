@@ -5,9 +5,9 @@ import (
 	"flag"
 	"os"
 
-	"github.com/zhixingdx/oipivot/backend/pkg/app"
-	"github.com/zhixingdx/oipivot/backend/pkg/logger"
-	"github.com/zhixingdx/oipivot/backend/pkg/trace"
+	"github.com/zhixingdx/public/pkg/app"
+	"github.com/zhixingdx/public/pkg/logger"
+	"github.com/zhixingdx/public/pkg/trace"
 
 	_ "go.uber.org/automaxprocs"
 )

@@ -5,7 +5,7 @@ package lang
 
 import (
 	"github.com/nicksnyder/go-i18n/v2/i18n"
-	"github.com/zhixingdx/oipivot/backend/pkg/lang"
+	"github.com/zhixingdx/public/pkg/lang"
 	"golang.org/x/text/language"
 )
 

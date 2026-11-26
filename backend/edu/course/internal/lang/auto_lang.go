@@ -7,9 +7,9 @@ import (
 
 	"github.com/google/wire"
 	"github.com/nicksnyder/go-i18n/v2/i18n"
-	"github.com/zhixingdx/oipivot-api/config"
-	"github.com/zhixingdx/oipivot/backend/pkg/lang"
-	log "github.com/zhixingdx/oipivot/backend/pkg/logger/kratoslog"
+	"github.com/zhixingdx/public/api/config"
+	"github.com/zhixingdx/public/pkg/lang"
+	log "github.com/zhixingdx/public/pkg/logger/kratoslog"
 	"golang.org/x/text/language"
 )
 

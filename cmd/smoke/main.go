@@ -9,7 +9,7 @@ import (
 	"time"
 
 	pb "github.com/zhixingdx/demo/backend/api/edu/course/v1"
-	"github.com/zhixingdx/oipivot/backend/pkg/middleware/meta"
+	"github.com/zhixingdx/public/pkg/middleware/meta"
 	"google.golang.org/grpc"
 	"google.golang.org/grpc/codes"
 	"google.golang.org/grpc/credentials/insecure"

@@ -5,7 +5,7 @@ package data
 import (
 	"context"
 
-	"github.com/zhixingdx/oipivot/backend/pkg/search"
+	"github.com/zhixingdx/public/pkg/search"
 )
 
 func ensureSearchIndexes(_ context.Context, _ *search.Client, _ bool) (*search.IndexEnsureResult, error) {

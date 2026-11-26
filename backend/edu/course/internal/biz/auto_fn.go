@@ -5,7 +5,7 @@ package biz
 import (
 	"context"
 
-	"github.com/zhixingdx/oipivot-api/apicommon/v1"
+	"github.com/zhixingdx/public/api/apicommon/v1"
 )
 
 // Health 委托既有用例执行服务健康检查。

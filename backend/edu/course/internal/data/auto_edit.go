@@ -10,7 +10,7 @@ import (
 	"github.com/zhixingdx/demo/backend/edu/course/internal/biz"
 	"github.com/zhixingdx/demo/backend/edu/course/internal/data/ent"
 	"github.com/zhixingdx/demo/backend/edu/course/internal/data/ent/predicate"
-	"github.com/zhixingdx/oipivot-api/fault"
+	"github.com/zhixingdx/public/api/fault"
 )
 
 // EditCourse 编辑课程
