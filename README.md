@@ -38,3 +38,7 @@ go test ./...
 ```
 
 新增教育服务时，在 `backend/edu/<name>/` 下维护自己的 `tables/` 与 `config.yaml`。参照课程服务填写 serviceType、serviceName、package 和 PB 路径，同一个 Yimoka 即可按各服务的配置生成。
+
+## 前端公共包示例
+
+[课程标签预览](frontend/shared/README.md)从 npm 安装固定版本 `@yimoka/shared@0.1.1`，用 `strToOptions` 驱动下拉选项。可独立启动。

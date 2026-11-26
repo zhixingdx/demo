@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="zh-CN">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>课程标签预览</title>
+  <style>
+    :root { font-family: "Source Sans 3", system-ui, sans-serif; color: #173e36; background: #f4f6f2; }
+    * { box-sizing: border-box; }
+    main { max-width: 34rem; margin: 10vh auto; padding: clamp(1.25rem, 5vw, 3rem); background: white; border-top: .3rem solid #237260; }
+    h1 { font-size: 1.8rem; margin: 0 0 1.8rem; }
+    label { display: block; font-weight: 600; }
+    input, select { width: 100%; font: inherit; color: inherit; background: #fff; padding: .65rem; border: 1px solid #82978e; border-radius: .35rem; margin: .5rem 0; }
+    p { font-size: .9rem; color: #495d52; margin: 0 0 1.6rem; }
+  </style>
+  <main>
+    <h1>课程标签预览</h1>
+    <label for="tags">标签名称</label>
+    <input id="tags" value="听力,阅读,写作" aria-describedby="hint">
+    <p id="hint">用英文逗号分隔标签，下方可预览学生看到的选项。</p>
+    <label for="options">选择课程标签</label>
+    <select id="options"></select>
+  </main>
+  <script type="module" src="./main.js"></script>
+</html>
